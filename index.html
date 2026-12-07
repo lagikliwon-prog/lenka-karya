@@ -68,7 +68,6 @@
   <!-- TOP NAVIGATION & HORIZONTAL STEPPER -->
   <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
-      <!-- Brand Identity -->
       <button onclick="goToStep(1)" class="flex items-center gap-2.5 text-left group focus:outline-none shrink-0">
         <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-teal-600 flex items-center justify-center text-white shadow-sm group-hover:scale-105 transition-transform">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
@@ -78,29 +77,27 @@
         </div>
         <div>
           <span class="font-extrabold text-lg tracking-tight text-slate-900">LensaKarya<span class="text-indigo-600">AI</span></span>
-          <span class="hidden md:inline-block ml-2 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200">Studio v2.5 Pro</span>
+          <span class="hidden md:inline-block ml-2 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200">Studio v2.6 Slash</span>
         </div>
       </button>
 
-      <!-- Horizontal Stepper -->
       <nav aria-label="Tahapan Kerja" class="flex items-center gap-1 sm:gap-2">
         <button id="nav-step-1" onclick="goToStep(1)" class="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-indigo-600 text-white shadow-sm">
           <span class="w-5 h-5 rounded-full bg-white/20 flex items-center justify-center text-[11px]">1</span>
           <span>Materi Foto</span>
         </button>
-        <svg class="w-4 h-4 text-slate-300 hidden xs:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        <svg class="w-4 h-4 text-slate-300 hidden xs:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
         <button id="nav-step-2" onclick="goToStep(2)" class="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all text-slate-500 hover:bg-slate-100">
           <span class="w-5 h-5 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center text-[11px]">2</span>
           <span>Pilih Ruang</span>
         </button>
-        <svg class="w-4 h-4 text-slate-300 hidden xs:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        <svg class="w-4 h-4 text-slate-300 hidden xs:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
         <button id="nav-step-3" onclick="goToStep(3)" class="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all text-slate-500 hover:bg-slate-100">
           <span class="w-5 h-5 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center text-[11px]">3</span>
           <span>Meja Editor</span>
         </button>
       </nav>
 
-      <!-- Right Actions -->
       <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
         <button onclick="exportSessionJSON()" title="Ekspor Sesi Proyek (.JSON)" class="hidden sm:inline-flex text-xs font-semibold text-slate-600 hover:text-indigo-600 px-2.5 py-1.5 rounded-lg border border-slate-200 hover:border-indigo-200 bg-white transition-colors">
           Ekspor JSON
@@ -119,16 +116,11 @@
     </div>
   </header>
 
-  <!-- MAIN WORKSPACE -->
   <main class="flex-1 flex flex-col">
 
-    <!-- =========================================================
-         STEP 1: ASYMMETRIC SPLIT-HERO UPLOAD WORKSPACE
-    ========================================================== -->
+    <!-- STEP 1 -->
     <section id="step-1" class="max-w-7xl mx-auto w-full px-4 sm:px-6 py-8 sm:py-12 my-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-
-        <!-- Left Column: Editorial Intro & Sample Gallery (5 cols) -->
         <div class="lg:col-span-5 space-y-6">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-bold tracking-wide uppercase">
             <span class="w-2 h-2 rounded-full bg-indigo-600 animate-pulse"></span>
@@ -143,7 +135,6 @@
             Dari pas foto biometrik berstandar resmi, katalog produk UMKM, hingga restorasi foto kenangan—semua dikerjakan dalam satu meja kerja dengan struktur wajah asli yang tetap terjaga.
           </p>
 
-          <!-- Text-to-Image Direct Entry -->
           <div class="pt-1">
             <button onclick="startTextToVisualMode()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold shadow-sm transition-all">
               <svg class="w-4 h-4 text-teal-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -153,7 +144,6 @@
             </button>
           </div>
 
-          <!-- 3 Ready-to-Use Sample Assets -->
           <div class="pt-4 border-t border-slate-200">
             <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Atau Uji Coba dengan 3 Materi Contoh:</p>
             <div class="grid grid-cols-3 gap-3">
@@ -192,7 +182,6 @@
           </div>
         </div>
 
-        <!-- Right Column: Gradient Dropzone Card (7 cols) -->
         <div class="lg:col-span-7">
           <div class="bg-white rounded-3xl p-4 sm:p-6 shadow-xl shadow-slate-200/60 border border-slate-200/80">
             <div id="dropzone" class="dropzone-gradient rounded-2xl p-8 sm:p-14 text-center cursor-pointer flex flex-col items-center justify-center min-h-[360px]" onclick="document.getElementById('file-input').click()">
@@ -226,15 +215,11 @@
             </div>
           </div>
         </div>
-
       </div>
     </section>
 
-    <!-- =========================================================
-         STEP 2: 4-TAB STRUCTURED WORKSPACE SELECTOR
-    ========================================================== -->
+    <!-- STEP 2 -->
     <section id="step-2" class="hidden max-w-7xl mx-auto w-full px-4 sm:px-6 py-8">
-      <!-- Top Context Bar -->
       <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm">
         <div class="flex items-center gap-4">
           <div id="step2-thumbs" class="flex -space-x-2 overflow-hidden"></div>
@@ -253,7 +238,6 @@
         </div>
       </div>
 
-      <!-- 4 Category Tabs -->
       <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 mb-6 border-b border-slate-200">
         <button onclick="switchCategoryTab('dokumen')" id="tab-dokumen" class="cat-tab whitespace-nowrap px-4 py-2.5 rounded-xl text-sm font-bold transition-all bg-indigo-600 text-white shadow-sm">
           1. Dokumen & Profil Resmi
@@ -269,28 +253,21 @@
         </button>
       </div>
 
-      <!-- Workspace Cards Container -->
-      <div id="workspace-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-        <!-- Populated dynamically by JS -->
-      </div>
+      <div id="workspace-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5"></div>
     </section>
 
-    <!-- =========================================================
-         STEP 3: 3-COLUMN PROFESSIONAL EDITOR DESK
-    ========================================================== -->
+    <!-- STEP 3 -->
     <section id="step-3" class="hidden flex-1 max-w-[1440px] mx-auto w-full px-4 sm:px-6 py-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
-        <!-- LEFT SIDEBAR: Photo Queue & Mode Switcher (2 cols) -->
+        <!-- LEFT SIDEBAR -->
         <aside class="lg:col-span-2 bg-white rounded-2xl border border-slate-200 p-3.5 shadow-sm space-y-4">
           <div class="flex items-center justify-between">
             <span class="text-xs font-extrabold uppercase tracking-wider text-slate-400">Antrean Foto</span>
             <button onclick="document.getElementById('file-input-more').click()" class="text-xs font-bold text-indigo-600 hover:underline">+ Tambah</button>
           </div>
 
-          <div id="editor-queue-list" class="flex lg:flex-col gap-2.5 overflow-x-auto lg:overflow-y-auto lg:max-h-[420px] no-scrollbar">
-            <!-- Thumbnails injected here -->
-          </div>
+          <div id="editor-queue-list" class="flex lg:flex-col gap-2.5 overflow-x-auto lg:overflow-y-auto lg:max-h-[420px] no-scrollbar"></div>
 
           <div class="pt-3 border-t border-slate-100 space-y-2">
             <button onclick="downloadAllProcessed()" id="btn-download-all" class="hidden w-full py-2 px-3 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-xs font-bold transition-colors">
@@ -303,10 +280,9 @@
           </div>
         </aside>
 
-        <!-- CENTER CANVAS: Preview, Overlay & Before/After (6 cols) -->
+        <!-- CENTER CANVAS -->
         <div class="lg:col-span-6 space-y-4">
           <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
-            <!-- Canvas Toolbar -->
             <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-slate-100">
               <div class="flex items-center gap-2">
                 <span id="editor-mode-badge" class="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 text-xs font-bold">Pas Foto Biometrik</span>
@@ -323,11 +299,9 @@
               </div>
             </div>
 
-            <!-- Main Visual Stage -->
             <div class="relative rounded-xl checkerboard border border-slate-200 overflow-hidden flex items-center justify-center min-h-[380px] sm:min-h-[460px] bg-slate-50">
               <canvas id="preview-canvas" class="max-w-full max-h-[460px] object-contain shadow-sm rounded-lg"></canvas>
 
-              <!-- Loading Spinner Overlay -->
               <div id="ai-loading-overlay" class="hidden absolute inset-0 bg-white/85 backdrop-blur-sm flex flex-col items-center justify-center p-6 text-center z-10">
                 <div class="w-12 h-12 border-4 border-indigo-200 border-t-indigo-600 rounded-full animate-spin mb-4"></div>
                 <p id="ai-loading-title" class="text-sm font-extrabold text-slate-900">AI Sedang Meracik Visual...</p>
@@ -335,21 +309,18 @@
               </div>
             </div>
 
-            <!-- Before / After Slider Control (Visible after AI process) -->
             <div id="compare-slider-box" class="hidden mt-3 pt-3 border-t border-slate-100 flex items-center gap-3">
               <span class="text-xs font-bold text-slate-500">Asli</span>
               <input type="range" id="compare-range" min="0" max="100" value="100" oninput="renderCanvasPreview()" class="flex-1 accent-indigo-600 cursor-pointer">
               <span class="text-xs font-bold text-indigo-600">Hasil AI</span>
             </div>
 
-            <!-- Version History Strip per Photo -->
             <div id="history-strip-box" class="hidden mt-3 pt-3 border-t border-slate-100">
               <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Riwayat Variasi Foto Ini:</p>
               <div id="history-thumbnails" class="flex items-center gap-2 overflow-x-auto no-scrollbar"></div>
             </div>
           </div>
 
-          <!-- Download & Export Bar -->
           <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-3">
             <div>
               <p class="text-xs font-bold text-slate-900">Ekspor & Siap Cetak</p>
@@ -370,25 +341,40 @@
           </div>
         </div>
 
-        <!-- RIGHT PANEL: Specialized AI Controls (4 cols) -->
+        <!-- RIGHT PANEL -->
         <aside class="lg:col-span-4 bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-5">
           <div>
             <h3 id="panel-title" class="text-base font-extrabold text-slate-900">Pengaturan Studio</h3>
             <p id="panel-subtitle" class="text-xs text-slate-500 mt-0.5">Sesuaikan parameter sebelum memproses dengan AI.</p>
           </div>
 
-          <!-- Dynamic Controls Container -->
-          <div id="dynamic-controls" class="space-y-4">
-            <!-- Injected based on selected workspace -->
+          <div id="dynamic-controls" class="space-y-4"></div>
+
+          <!-- Custom Additional Prompt + Slash Command & Keyword Detection -->
+          <div class="relative">
+            <div class="flex items-center justify-between mb-1.5">
+              <label class="block text-xs font-bold text-slate-700">Instruksi Tambahan (Ketik <code>/</code> untuk Perintah)</label>
+              <button type="button" onclick="toggleSlashMenu()" class="text-[11px] font-bold text-indigo-600 hover:underline">/ Perintah</button>
+            </div>
+
+            <textarea
+              id="custom-prompt-input"
+              rows="2"
+              oninput="handlePromptInput(this)"
+              onkeydown="handlePromptKeydown(event)"
+              placeholder="Contoh: retouching wajah halus, atau ketik /retouch, /poster, /pasfoto..."
+              class="w-full rounded-xl border border-slate-200 px-3 py-2 text-xs text-slate-800 focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100"
+            ></textarea>
+
+            <!-- Detected Keywords & Slash Chips -->
+            <div id="detected-tags-bar" class="hidden flex-wrap items-center gap-1.5 mt-2"></div>
+
+            <!-- Slash Command Popover -->
+            <div id="slash-command-popover" class="hidden mt-2 rounded-xl border border-slate-200 bg-slate-50/95 p-2 shadow-lg space-y-1 max-h-52 overflow-y-auto z-20">
+              <!-- Populated by JS -->
+            </div>
           </div>
 
-          <!-- Custom Additional Prompt -->
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1.5">Instruksi Tambahan (Opsional)</label>
-            <textarea id="custom-prompt-input" rows="2" placeholder="Contoh: Pencahayaan lebih hangat, rapikan anak rambut, pertahankan senyum alami..." class="w-full rounded-xl border border-slate-200 px-3 py-2 text-xs text-slate-800 focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100"></textarea>
-          </div>
-
-          <!-- Execute AI Processing Buttons -->
           <div class="space-y-2.5">
             <button onclick="processWithAI(false)" class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-indigo-600 to-teal-600 hover:from-indigo-700 hover:to-teal-700 text-white text-sm font-extrabold shadow-md shadow-indigo-200 transition-all flex items-center justify-center gap-2">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
@@ -402,8 +388,7 @@
             </button>
           </div>
 
-          <!-- Notice Banner -->
-          <div id="ai-feedback-banner" class="hidden rounded-xl p-3 text-xs font-medium"></div>
+          <div id="ai-feedback-banner" class="hidden rounded-xl p-3 text-xs font-medium leading-relaxed break-words"></div>
         </aside>
 
       </div>
@@ -433,15 +418,13 @@
   <div id="help-modal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
     <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 space-y-4">
       <div class="flex items-center justify-between">
-        <h3 class="text-lg font-extrabold text-slate-900">Alur Kerja LensaKarya AI</h3>
+        <h3 class="text-lg font-extrabold text-slate-900">Alur Kerja & Perintah Cepat</h3>
         <button onclick="toggleHelpModal()" class="text-slate-400 hover:text-slate-600 font-bold text-lg">&times;</button>
       </div>
-      <ol class="space-y-3 text-xs sm:text-sm text-slate-600 list-decimal pl-5">
-        <li><strong>Siapkan Materi Foto:</strong> Unggah satu atau banyak foto sekaligus, gunakan foto contoh, atau masuk ke mode <em>Text-to-Visual</em> tanpa foto.</li>
-        <li><strong>Pilih Ruang Kerja:</strong> Tentukan kategori kebutuhan (Dokumen Resmi, Produk Komersial, Momen Keluarga, atau Eksplorasi Seni).</li>
-        <li><strong>Sesuaikan & Proses AI:</strong> Atur warna latar, ukuran cetak biometrik, judul sampul, atau gaya pencahayaan lalu proses satu foto atau seluruh antrean.</li>
-        <li><strong>Riwayat, Unduh & Cetak A4:</strong> Bandingkan hasil sebelum dan sesudah, pilih variasi dari riwayat, lalu unduh satuan atau lembar cetak grid A4 siap potong.</li>
-      </ol>
+      <div class="space-y-2.5 text-xs sm:text-sm text-slate-600">
+        <p><strong>Slash Command di Instruksi Tambahan:</strong> Ketik <code>/</code> lalu pilih atau tekan <code>Enter</code> untuk menyisipkan perintah seperti <code>/retouch</code>, <code>/pasfoto</code>, <code>/poster</code>, <code>/flyer</code>, <code>/banner</code>, <code>/cerah</code>, atau <code>/tajam</code>.</p>
+        <p><strong>Deteksi Kata Otomatis:</strong> Kata seperti <em>retouch</em>, <em>wajah</em>, <em>merah</em>, <em>biru</em>, <em>putih</em>, <em>poster</em>, atau <em>cerah</em> otomatis terdeteksi sebagai chip aksi editing.</p>
+      </div>
       <div class="pt-2 flex justify-end">
         <button onclick="toggleHelpModal()" class="px-5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold">Mengerti</button>
       </div>
@@ -449,157 +432,64 @@
   </div>
 
   <script>
-    // =========================================================
-    // STATE & CONFIGURATION
-    // =========================================================
     const WORKSPACES = [
-      {
-        id: 'pas-foto',
-        tab: 'dokumen',
-        title: 'Pas Foto Biometrik',
-        desc: 'Ganti latar merah/biru/putih, rapikan busana formal & panduan garis kepala-dagu.',
-        tag: 'Standar Resmi',
-        promptBase: 'Formal biometric ID passport portrait photo, symmetrical front-facing posture, neat formal attire, studio even lighting, preserve exact original facial features and identity.'
-      },
-      {
-        id: 'profil-korporat',
-        tab: 'dokumen',
-        title: 'Profil Korporat & CV',
-        desc: 'Potret profesional untuk LinkedIn, resume, dan profil perusahaan dengan pencahayaan studio.',
-        tag: 'Karier',
-        promptBase: 'Executive corporate headshot portrait, clean modern office bokeh background, soft key studio lighting, confident natural expression, preserve exact original face.'
-      },
-      {
-        id: 'foto-wisuda',
-        tab: 'dokumen',
-        title: 'Potret Kelulusan & Toga',
-        desc: 'Sempurnakan pencahayaan studio wisuda dengan latar klasik kampus yang elegan.',
-        tag: 'Akademik',
-        promptBase: 'Academic graduation studio portrait wearing graduation gown and cap, warm classic library or studio backdrop, crisp detail, preserve exact original face.'
-      },
-      {
-        id: 'perluas-bingkai',
-        tab: 'dokumen',
-        title: 'Perluas Rasio Kanvas',
-        desc: 'Perlebar area latar foto secara mulus untuk kebutuhan banner, vertikal, atau lanskap.',
-        tag: 'Outpainting',
-        promptBase: 'Seamlessly extend and outpaint the background scenery around the subject while keeping the original subject completely unchanged and sharp.'
-      },
-      {
-        id: 'katalog-umkm',
-        tab: 'komersial',
-        title: 'Katalog Produk UMKM',
-        desc: 'Sulap foto produk sederhana menjadi tampilan komersial berlatar studio atau meja estetik.',
-        tag: 'E-Commerce',
-        promptBase: 'Commercial product photography on a clean minimalist podium with soft natural shadows, crisp studio lighting, high-end advertising look, keep product label and shape accurate.'
-      },
-      {
-        id: 'sampul-editorial',
-        tab: 'komersial',
-        title: 'Sampul Majalah & Poster',
-        desc: 'Komposisi potret editorial bergaya sampul majalah lengkap dengan tipografi judul.',
-        tag: 'Publikasi',
-        promptBase: 'High-fashion editorial magazine cover portrait, dramatic rim lighting, refined color grading, clean composition suitable for cover typography, preserve original face.'
-      },
-      {
-        id: 'kuliner-menu',
-        tab: 'komersial',
-        title: 'Foto Menu & Kuliner',
-        desc: 'Tingkatkan kelezatan visual makanan dan minuman dengan pencahayaan hangat menggugah selera.',
-        tag: 'F&B',
-        promptBase: 'Appetizing food and beverage commercial photography, warm natural window lighting, shallow depth of field, rich textures and fresh colors.'
-      },
-      {
-        id: 'sudut-kamera',
-        tab: 'komersial',
-        title: 'Variasi Sudut & Pose',
-        desc: 'Sesuaikan komposisi sudut pengambilan gambar tanpa mengubah identitas subjek utama.',
-        tag: 'Komposisi',
-        promptBase: 'Adjust camera framing and subtle natural posture while strictly preserving the exact facial identity, clothing style, and realism.'
-      },
-      {
-        id: 'kurasi-acara',
-        tab: 'momen',
-        title: 'Kurasi Liputan Acara',
-        desc: 'Seleksi cepat foto terbaik dari acara sekolah, seminar, atau pernikahan dengan koreksi warna.',
-        tag: 'Batch Culling',
-        promptBase: 'Event documentary photography color correction, balanced skin tones, crisp clarity, vibrant natural atmosphere, preserve all faces accurately.'
-      },
-      {
-        id: 'potret-keluarga',
-        tab: 'momen',
-        title: 'Studio Keluarga Harmonis',
-        desc: 'Satukan suasana hangat potret keluarga dengan pencahayaan studio lembut.',
-        tag: 'Keluarga',
-        promptBase: 'Warm cohesive family studio portrait, soft diffused lighting, harmonious neutral interior backdrop, natural joyful expressions, preserve every person face.'
-      },
-      {
-        id: 'momen-berdua',
-        tab: 'momen',
-        title: 'Potret Pasangan & Prewedding',
-        desc: 'Nuansa romantis sinematik indoor maupun outdoor dengan warna lembut elegan.',
-        tag: 'Romantis',
-        promptBase: 'Romantic prewedding editorial photography, golden hour soft cinematic lighting, timeless aesthetic, preserve exact facial identities.'
-      },
-      {
-        id: 'cita-cita-anak',
-        tab: 'momen',
-        title: 'Potret Profesi Anak',
-        desc: 'Visual kreatif anak mengenakan seragam berbagai profesi impian secara realistis.',
-        tag: 'Edukasi',
-        promptBase: 'Realistic studio portrait of a child wearing a neat profession uniform in a friendly themed environment, bright studio lighting, preserve child exact face.'
-      },
-      {
-        id: 'restorasi-hd',
-        tab: 'kreatif',
-        title: 'Restorasi & Tajamkan Foto',
-        desc: 'Perbaiki foto lama yang buram, pudar, atau hitam-putih menjadi jernih dan berwarna alami.',
-        tag: 'Pemulihan',
-        promptBase: 'Photo restoration and high-definition enhancement, remove scratches and blur, restore natural realistic colors and fine skin textures while keeping original facial likeness.'
-      },
-      {
-        id: 'diorama-mini',
-        tab: 'kreatif',
-        title: 'Miniatur Diorama 3D',
-        desc: 'Ubah foto pemandangan atau subjek menjadi dunia miniatur tilt-shift yang unik.',
-        tag: '3D Makro',
-        promptBase: 'Tilt-shift macro 3D miniature diorama style, handcrafted miniature world aesthetic, shallow depth of field, vibrant studio miniature lighting.'
-      },
-      {
-        id: 'ilustrasi-karikatur',
-        tab: 'kreatif',
-        title: 'Ilustrasi & Seni Lukis',
-        desc: 'Transformasi foto menjadi ilustrasi digital, cat air, atau kartun 3D ekspresif.',
-        tag: 'Gaya Seni',
-        promptBase: 'Stylized artistic digital illustration with expressive brushwork and rich color palette while maintaining recognizable facial likeness.'
-      },
-      {
-        id: 'sketsa-realis',
-        tab: 'kreatif',
-        title: 'Sketsa ke Visual Nyata',
-        desc: 'Wujudkan coretan sketsa desain atau konsep menjadi render visual fotorealistis.',
-        tag: 'Konsep',
-        promptBase: 'Transform rough concept sketch into a highly detailed photorealistic studio photograph with realistic materials, lighting, and textures.'
-      }
+      { id: 'pas-foto', tab: 'dokumen', title: 'Pas Foto Biometrik', desc: 'Ganti latar merah/biru/putih, rapikan busana formal & panduan garis kepala-dagu.', tag: 'Standar Resmi', promptBase: 'Formal biometric ID passport portrait photo, symmetrical front-facing posture, neat formal attire, studio even lighting, preserve exact original facial features and identity.' },
+      { id: 'profil-korporat', tab: 'dokumen', title: 'Profil Korporat & CV', desc: 'Potret profesional untuk LinkedIn, resume, dan profil perusahaan dengan pencahayaan studio.', tag: 'Karier', promptBase: 'Executive corporate headshot portrait, clean modern office bokeh background, soft key studio lighting, confident natural expression, preserve exact original face.' },
+      { id: 'foto-wisuda', tab: 'dokumen', title: 'Potret Kelulusan & Toga', desc: 'Sempurnakan pencahayaan studio wisuda dengan latar klasik kampus yang elegan.', tag: 'Akademik', promptBase: 'Academic graduation studio portrait wearing graduation gown and cap, warm classic library or studio backdrop, crisp detail, preserve exact original face.' },
+      { id: 'perluas-bingkai', tab: 'dokumen', title: 'Perluas Rasio Kanvas', desc: 'Perlebar area latar foto secara mulus untuk kebutuhan banner, vertikal, atau lanskap.', tag: 'Outpainting', promptBase: 'Seamlessly extend and outpaint the background scenery around the subject while keeping the original subject completely unchanged and sharp.' },
+      { id: 'katalog-umkm', tab: 'komersial', title: 'Katalog Produk UMKM', desc: 'Sulap foto produk sederhana menjadi tampilan komersial berlatar studio atau meja estetik.', tag: 'E-Commerce', promptBase: 'Commercial product photography on a clean minimalist podium with soft natural shadows, crisp studio lighting, high-end advertising look, keep product label and shape accurate.' },
+      { id: 'sampul-editorial', tab: 'komersial', title: 'Sampul Majalah & Poster', desc: 'Komposisi potret editorial bergaya sampul majalah lengkap dengan tipografi judul.', tag: 'Publikasi', promptBase: 'High-fashion editorial magazine cover portrait, dramatic rim lighting, refined color grading, clean composition suitable for cover typography, preserve original face.' },
+      { id: 'kuliner-menu', tab: 'komersial', title: 'Foto Menu & Kuliner', desc: 'Tingkatkan kelezatan visual makanan dan minuman dengan pencahayaan hangat menggugah selera.', tag: 'F&B', promptBase: 'Appetizing food and beverage commercial photography, warm natural window lighting, shallow depth of field, rich textures and fresh colors.' },
+      { id: 'sudut-kamera', tab: 'komersial', title: 'Variasi Sudut & Pose', desc: 'Sesuaikan komposisi sudut pengambilan gambar tanpa mengubah identitas subjek utama.', tag: 'Komposisi', promptBase: 'Adjust camera framing and subtle natural posture while strictly preserving the exact facial identity, clothing style, and realism.' },
+      { id: 'kurasi-acara', tab: 'momen', title: 'Kurasi Liputan Acara', desc: 'Seleksi cepat foto terbaik dari acara sekolah, seminar, atau pernikahan dengan koreksi warna.', tag: 'Batch Culling', promptBase: 'Event documentary photography color correction, balanced skin tones, crisp clarity, vibrant natural atmosphere, preserve all faces accurately.' },
+      { id: 'potret-keluarga', tab: 'momen', title: 'Studio Keluarga Harmonis', desc: 'Satukan suasana hangat potret keluarga dengan pencahayaan studio lembut.', tag: 'Keluarga', promptBase: 'Warm cohesive family studio portrait, soft diffused lighting, harmonious neutral interior backdrop, natural joyful expressions, preserve every person face.' },
+      { id: 'momen-berdua', tab: 'momen', title: 'Potret Pasangan & Prewedding', desc: 'Nuansa romantis sinematik indoor maupun outdoor dengan warna lembut elegan.', tag: 'Romantis', promptBase: 'Romantic prewedding editorial photography, golden hour soft cinematic lighting, timeless aesthetic, preserve exact facial identities.' },
+      { id: 'cita-cita-anak', tab: 'momen', title: 'Potret Profesi Anak', desc: 'Visual kreatif anak mengenakan seragam berbagai profesi impian secara realistis.', tag: 'Edukasi', promptBase: 'Realistic studio portrait of a child wearing a neat profession uniform in a friendly themed environment, bright studio lighting, preserve child exact face.' },
+      { id: 'restorasi-hd', tab: 'kreatif', title: 'Restorasi & Tajamkan Foto', desc: 'Perbaiki foto lama yang buram, pudar, atau hitam-putih menjadi jernih dan berwarna alami.', tag: 'Pemulihan', promptBase: 'Photo restoration and high-definition enhancement, remove scratches and blur, restore natural realistic colors and fine skin textures while keeping original facial likeness.' },
+      { id: 'diorama-mini', tab: 'kreatif', title: 'Miniatur Diorama 3D', desc: 'Ubah foto pemandangan atau subjek menjadi dunia miniatur tilt-shift yang unik.', tag: '3D Makro', promptBase: 'Tilt-shift macro 3D miniature diorama style, handcrafted miniature world aesthetic, shallow depth of field, vibrant studio miniature lighting.' },
+      { id: 'ilustrasi-karikatur', tab: 'kreatif', title: 'Ilustrasi & Seni Lukis', desc: 'Transformasi foto menjadi ilustrasi digital, cat air, atau kartun 3D ekspresif.', tag: 'Gaya Seni', promptBase: 'Stylized artistic digital illustration with expressive brushwork and rich color palette while maintaining recognizable facial likeness.' },
+      { id: 'sketsa-realis', tab: 'kreatif', title: 'Sketsa ke Visual Nyata', desc: 'Wujudkan coretan sketsa desain atau konsep menjadi render visual fotorealistis.', tag: 'Konsep', promptBase: 'Transform rough concept sketch into a highly detailed photorealistic studio photograph with realistic materials, lighting, and textures.' }
+    ];
+
+    const SLASH_COMMANDS = [
+      { cmd: '/retouch', label: 'Retouch Wajah & Kulit', desc: 'Haluskan tekstur kulit alami, kurangi kilap berlebih, jaga identitas asli.', prompt: 'natural skin retouching, clean blemishes while keeping natural pores and exact facial identity', filter: 'contrast(1.04) brightness(1.03) saturate(1.05)' },
+      { cmd: '/pasfoto', label: 'Format Pas Foto Resmi', desc: 'Pindah ke mode Pas Foto Biometrik dengan garis bantu kepala & dagu.', workspaceId: 'pas-foto', prompt: 'neat formal passport composition, balanced studio lighting, keep exact face' },
+      { cmd: '/latar-merah', label: 'Latar Merah Resmi', desc: 'Atur latar belakang merah (#DC2626) untuk pas foto.', bgColor: '#DC2626', prompt: 'clean solid red background #DC2626' },
+      { cmd: '/latar-biru', label: 'Latar Biru Resmi', desc: 'Atur latar belakang biru (#1D4ED8) untuk pas foto.', bgColor: '#1D4ED8', prompt: 'clean solid blue background #1D4ED8' },
+      { cmd: '/poster', label: 'Desain Poster Editorial', desc: 'Arahkan ke mode Sampul Majalah & Poster dengan tata letak judul.', workspaceId: 'sampul-editorial', prompt: 'bold editorial poster composition with clean typography space and dramatic lighting' },
+      { cmd: '/flyer', label: 'Promosi Flyer / Brosur', desc: 'Gaya visual promosi komersial yang menarik perhatian.', workspaceId: 'katalog-umkm', prompt: 'modern promotional flyer visual composition, vibrant clean studio lighting' },
+      { cmd: '/banner', label: 'Perluas Banner Kanvas', desc: 'Buka ruang kerja Perluas Rasio Kanvas untuk kebutuhan banner.', workspaceId: 'perluas-bingkai', prompt: 'wide banner composition with extended harmonious background' },
+      { cmd: '/cerah', label: 'Cerahkan Pencahayaan', desc: 'Tingkatkan kecerahan dan keseimbangan warna foto.', prompt: 'brighten exposure naturally, balanced highlights and shadows, clear skin tone', filter: 'brightness(1.08) contrast(1.05)' },
+      { cmd: '/tajam', label: 'Pertajam Detail & HD', desc: 'Arahkan ke Restorasi & Tajamkan Foto.', workspaceId: 'restorasi-hd', prompt: 'crisp high-definition detail enhancement, sharpen eyes and textures naturally', filter: 'contrast(1.12) saturate(1.08)' }
+    ];
+
+    const KEYWORD_RULES = [
+      { pattern: /\b(retouch|halus|jerawat|pori|kulit|wajah)\b/i, chip: 'Retouch Wajah', prompt: 'natural facial skin retouching, smooth blemishes while preserving original facial structure and pores', bgColor: null },
+      { pattern: /\b(merah|red)\b/i, chip: 'Latar Merah', prompt: 'solid red studio background #DC2626', bgColor: '#DC2626' },
+      { pattern: /\b(biru|blue)\b/i, chip: 'Latar Biru', prompt: 'solid blue studio background #1D4ED8', bgColor: '#1D4ED8' },
+      { pattern: /\b(putih|white)\b/i, chip: 'Latar Putih', prompt: 'clean solid white studio background #FFFFFF', bgColor: '#FFFFFF' },
+      { pattern: /\b(poster|majalah|cover)\b/i, chip: 'Mode Poster', prompt: 'editorial magazine poster layout with balanced lighting and focal hierarchy', bgColor: null },
+      { pattern: /\b(flyer|brosur|promo|produk)\b/i, chip: 'Gaya Flyer Produk', prompt: 'clean commercial flyer visual with studio rim lighting', bgColor: null },
+      { pattern: /\b(banner|lebar|luas)\b/i, chip: 'Perluas Kanvas', prompt: 'extended wide background scenery seamlessly blended', bgColor: null },
+      { pattern: /\b(cerah|terang|hangat)\b/i, chip: 'Cahaya Lebih Cerah', prompt: 'bright warm balanced studio lighting', bgColor: null }
     ];
 
     const state = {
       step: 1,
       activeTab: 'dokumen',
       selectedWorkspace: WORKSPACES[0],
-      photos: [], // { id, name, originalDataUrl, processedDataUrl, history: [], score }
+      photos: [],
       activePhotoIndex: 0,
       textOnlyMode: false,
       compareMode: false,
       bgColor: '#DC2626',
       printSize: '3x4',
       magazineTitle: 'LENSA KARYA',
-      magazineSubtitle: 'EDISI SPESIAL INOVASI & KREATIVITAS'
+      magazineSubtitle: 'EDISI SPESIAL INOVASI & KREATIVITAS',
+      detectedChips: [],
+      slashSelectionIdx: 0
     };
 
-    // =========================================================
-    // NAVIGATION & INITIALIZATION
-    // =========================================================
     window.addEventListener('DOMContentLoaded', () => {
       setupDragAndDrop();
       renderWorkspaceCards();
@@ -609,6 +499,174 @@
       }
     });
 
+    // =========================================================
+    // SLASH COMMAND & KEYWORD DETECTION
+    // =========================================================
+    function toggleSlashMenu(forceShow = null) {
+      const pop = document.getElementById('slash-command-popover');
+      const shouldShow = forceShow !== null ? forceShow : pop.classList.contains('hidden');
+      if (shouldShow) {
+        state.slashSelectionIdx = 0;
+        renderSlashPopover('');
+        pop.classList.remove('hidden');
+      } else {
+        pop.classList.add('hidden');
+      }
+    }
+
+    function handlePromptInput(textarea) {
+      const val = textarea.value;
+      const slashMatch = val.match(/(?:^|\s)(\/[a-zA-Z0-9-]*)$/);
+
+      if (slashMatch) {
+        const query = slashMatch[1].toLowerCase();
+        renderSlashPopover(query);
+        document.getElementById('slash-command-popover').classList.remove('hidden');
+      } else {
+        document.getElementById('slash-command-popover').classList.add('hidden');
+      }
+
+      detectKeywordsInPrompt(val);
+    }
+
+    function handlePromptKeydown(event) {
+      const pop = document.getElementById('slash-command-popover');
+      if (pop.classList.contains('hidden')) return;
+
+      const items = pop.querySelectorAll('[data-slash-cmd]');
+      if (!items.length) return;
+
+      if (event.key === 'ArrowDown') {
+        event.preventDefault();
+        state.slashSelectionIdx = (state.slashSelectionIdx + 1) % items.length;
+        highlightSlashItem(items);
+      } else if (event.key === 'ArrowUp') {
+        event.preventDefault();
+        state.slashSelectionIdx = (state.slashSelectionIdx - 1 + items.length) % items.length;
+        highlightSlashItem(items);
+      } else if (event.key === 'Enter') {
+        event.preventDefault();
+        const cmd = items[state.slashSelectionIdx]?.getAttribute('data-slash-cmd');
+        if (cmd) applySlashCommand(cmd);
+      } else if (event.key === 'Escape') {
+        pop.classList.add('hidden');
+      }
+    }
+
+    function highlightSlashItem(items) {
+      items.forEach((el, idx) => {
+        if (idx === state.slashSelectionIdx) {
+          el.classList.add('bg-indigo-100', 'border-indigo-300');
+        } else {
+          el.classList.remove('bg-indigo-100', 'border-indigo-300');
+        }
+      });
+    }
+
+    function renderSlashPopover(query) {
+      const pop = document.getElementById('slash-command-popover');
+      const filtered = SLASH_COMMANDS.filter(item =>
+        !query || item.cmd.includes(query) || item.label.toLowerCase().includes(query.replace('/', ''))
+      );
+
+      if (filtered.length === 0) {
+        pop.innerHTML = `<p class="px-2.5 py-2 text-[11px] text-slate-400">Tidak ada perintah cocok dengan "${query}".</p>`;
+        return;
+      }
+
+      pop.innerHTML = filtered.map((item, idx) => `
+        <button
+          type="button"
+          data-slash-cmd="${item.cmd}"
+          onclick="applySlashCommand('${item.cmd}')"
+          class="w-full text-left px-2.5 py-2 rounded-lg border border-transparent hover:bg-indigo-50 flex items-start justify-between gap-2 transition-colors ${idx === state.slashSelectionIdx ? 'bg-indigo-100 border-indigo-300' : ''}"
+        >
+          <div>
+            <span class="text-xs font-extrabold text-indigo-700">${item.cmd}</span>
+            <span class="ml-1.5 text-xs font-bold text-slate-800">${item.label}</span>
+            <p class="text-[11px] text-slate-500">${item.desc}</p>
+          </div>
+          <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-white border border-slate-200 text-slate-500 shrink-0">Pilih</span>
+        </button>
+      `).join('');
+    }
+
+    function applySlashCommand(cmdName) {
+      const item = SLASH_COMMANDS.find(s => s.cmd === cmdName);
+      const textarea = document.getElementById('custom-prompt-input');
+      if (!item || !textarea) return;
+
+      // Replace trailing /command token with clean descriptive text
+      const replaced = textarea.value.replace(/(?:^|\s)(\/[a-zA-Z0-9-]*)$/, match => {
+        const leadingSpace = match.startsWith(' ') ? ' ' : '';
+        return `${leadingSpace}${item.label.toLowerCase()}`;
+      });
+      textarea.value = replaced;
+
+      if (item.bgColor) {
+        state.bgColor = item.bgColor;
+      }
+
+      if (item.workspaceId && state.selectedWorkspace.id !== item.workspaceId) {
+        const nextWs = WORKSPACES.find(w => w.id === item.workspaceId);
+        if (nextWs) {
+          state.selectedWorkspace = nextWs;
+          document.getElementById('editor-mode-badge').textContent = nextWs.title;
+          document.getElementById('panel-title').textContent = nextWs.title;
+          document.getElementById('panel-subtitle').textContent = nextWs.desc;
+          renderDynamicControls();
+          renderCanvasPreview();
+        }
+      } else {
+        renderDynamicControls();
+        renderCanvasPreview();
+      }
+
+      document.getElementById('slash-command-popover').classList.add('hidden');
+      detectKeywordsInPrompt(textarea.value);
+      showFeedback(`Perintah ${item.cmd} (${item.label}) diterapkan.`, 'info');
+    }
+
+    function detectKeywordsInPrompt(text) {
+      const bar = document.getElementById('detected-tags-bar');
+      const matched = [];
+
+      KEYWORD_RULES.forEach(rule => {
+        if (rule.pattern.test(text)) {
+          matched.push(rule);
+          if (rule.bgColor) {
+            state.bgColor = rule.bgColor;
+          }
+        }
+      });
+
+      state.detectedChips = matched;
+
+      if (matched.length === 0) {
+        bar.classList.add('hidden');
+        bar.innerHTML = '';
+        return;
+      }
+
+      bar.classList.remove('hidden');
+      bar.classList.add('flex');
+      bar.innerHTML = `<span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Terdeteksi:</span>` +
+        matched.map(m => `
+          <span class="px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 text-[11px] font-bold">
+            ${m.chip}
+          </span>
+        `).join('');
+    }
+
+    function getDetectedKeywordPromptAdditions() {
+      const text = document.getElementById('custom-prompt-input')?.value || '';
+      detectKeywordsInPrompt(text);
+      return state.detectedChips.map(c => c.prompt).join(', ');
+    }
+
+    // =========================================================
+    // NAVIGATION & UPLOAD
+    // =========================================================
     function goToStep(targetStep) {
       if ((targetStep === 2 || targetStep === 3) && state.photos.length === 0 && !state.textOnlyMode) {
         loadSampleAsset('potret');
@@ -617,12 +675,7 @@
 
       state.step = targetStep;
       ['step-1', 'step-2', 'step-3'].forEach((id, idx) => {
-        const el = document.getElementById(id);
-        if (idx + 1 === targetStep) {
-          el.classList.remove('hidden');
-        } else {
-          el.classList.add('hidden');
-        }
+        document.getElementById(id).classList.toggle('hidden', idx + 1 !== targetStep);
       });
 
       [1, 2, 3].forEach(num => {
@@ -641,45 +694,29 @@
       if (targetStep === 3) initEditorDesk();
     }
 
-    // =========================================================
-    // STEP 1: FILE UPLOAD & SAMPLE ASSETS
-    // =========================================================
     function setupDragAndDrop() {
       const dz = document.getElementById('dropzone');
       ['dragenter', 'dragover'].forEach(evt => {
-        dz.addEventListener(evt, e => {
-          e.preventDefault();
-          dz.classList.add('drag-active');
-        });
+        dz.addEventListener(evt, e => { e.preventDefault(); dz.classList.add('drag-active'); });
       });
       ['dragleave', 'drop'].forEach(evt => {
-        dz.addEventListener(evt, e => {
-          e.preventDefault();
-          dz.classList.remove('drag-active');
-        });
+        dz.addEventListener(evt, e => { e.preventDefault(); dz.classList.remove('drag-active'); });
       });
       dz.addEventListener('drop', e => {
-        const files = e.dataTransfer.files;
-        if (files && files.length > 0) {
-          processUploadedFiles(files, false);
-        }
+        if (e.dataTransfer.files?.length > 0) processUploadedFiles(e.dataTransfer.files, false);
       });
     }
 
     function handleFileSelect(event, append = false) {
-      const files = event.target.files;
-      if (files && files.length > 0) {
-        processUploadedFiles(files, append);
-      }
+      if (event.target.files?.length > 0) processUploadedFiles(event.target.files, append);
       event.target.value = '';
     }
 
     function processUploadedFiles(fileList, append) {
       state.textOnlyMode = false;
       if (!append) state.photos = [];
-
       const validFiles = Array.from(fileList).filter(f => f.type.startsWith('image/'));
-      if (validFiles.length === 0) return;
+      if (!validFiles.length) return;
 
       let loadedCount = 0;
       validFiles.forEach((file, index) => {
@@ -696,13 +733,9 @@
           loadedCount++;
           if (loadedCount === validFiles.length) {
             state.activePhotoIndex = state.photos.length - validFiles.length;
-            if (state.step === 1) {
-              goToStep(2);
-            } else if (state.step === 2) {
-              updateStep2Header();
-            } else {
-              initEditorDesk();
-            }
+            if (state.step === 1) goToStep(2);
+            else if (state.step === 2) updateStep2Header();
+            else initEditorDesk();
           }
         };
         reader.readAsDataURL(file);
@@ -726,98 +759,48 @@
 
     function createBlankCanvasDataUrl() {
       const c = document.createElement('canvas');
-      c.width = 800;
-      c.height = 800;
+      c.width = 800; c.height = 800;
       const ctx = c.getContext('2d');
       const grad = ctx.createLinearGradient(0, 0, 800, 800);
-      grad.addColorStop(0, '#EEF2FF');
-      grad.addColorStop(1, '#CCFBF1');
-      ctx.fillStyle = grad;
-      ctx.fillRect(0, 0, 800, 800);
-      ctx.fillStyle = '#4F46E5';
-      ctx.font = 'bold 28px sans-serif';
-      ctx.textAlign = 'center';
+      grad.addColorStop(0, '#EEF2FF'); grad.addColorStop(1, '#CCFBF1');
+      ctx.fillStyle = grad; ctx.fillRect(0, 0, 800, 800);
+      ctx.fillStyle = '#4F46E5'; ctx.font = 'bold 28px sans-serif'; ctx.textAlign = 'center';
       ctx.fillText('Kanvas Kosong Siap Dibuat dengan AI', 400, 390);
-      ctx.fillStyle = '#64748B';
-      ctx.font = '18px sans-serif';
-      ctx.fillText('Tulis deskripsi visual pada panel di sebelah kanan', 400, 425);
+      ctx.fillStyle = '#64748B'; ctx.font = '18px sans-serif';
+      ctx.fillText('Tulis deskripsi atau ketik /perintah pada panel kanan', 400, 425);
       return c.toDataURL('image/png');
     }
 
     function loadSampleAsset(type) {
       state.textOnlyMode = false;
       const c = document.createElement('canvas');
-      c.width = 720;
-      c.height = 900;
+      c.width = 720; c.height = 900;
       const ctx = c.getContext('2d');
 
       if (type === 'potret') {
-        ctx.fillStyle = '#E2E8F0';
-        ctx.fillRect(0, 0, 720, 900);
-        ctx.fillStyle = '#1E293B';
-        ctx.beginPath();
-        ctx.ellipse(360, 840, 230, 190, 0, Math.PI, 0);
-        ctx.fill();
-        ctx.fillStyle = '#FFFFFF';
-        ctx.beginPath();
-        ctx.moveTo(310, 650);
-        ctx.lineTo(410, 650);
-        ctx.lineTo(360, 780);
-        ctx.closePath();
-        ctx.fill();
-        ctx.fillStyle = '#F1C29B';
-        ctx.fillRect(325, 540, 70, 120);
-        ctx.beginPath();
-        ctx.ellipse(360, 410, 115, 145, 0, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.fillStyle = '#0F172A';
-        ctx.beginPath();
-        ctx.ellipse(360, 330, 120, 95, 0, Math.PI, 0);
-        ctx.fill();
-        ctx.fillStyle = '#1E293B';
-        ctx.beginPath();
-        ctx.arc(315, 405, 10, 0, Math.PI * 2);
-        ctx.arc(405, 405, 10, 0, Math.PI * 2);
-        ctx.fill();
+        ctx.fillStyle = '#E2E8F0'; ctx.fillRect(0, 0, 720, 900);
+        ctx.fillStyle = '#1E293B'; ctx.beginPath(); ctx.ellipse(360, 840, 230, 190, 0, Math.PI, 0); ctx.fill();
+        ctx.fillStyle = '#FFFFFF'; ctx.beginPath(); ctx.moveTo(310, 650); ctx.lineTo(410, 650); ctx.lineTo(360, 780); ctx.closePath(); ctx.fill();
+        ctx.fillStyle = '#F1C29B'; ctx.fillRect(325, 540, 70, 120);
+        ctx.beginPath(); ctx.ellipse(360, 410, 115, 145, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#0F172A'; ctx.beginPath(); ctx.ellipse(360, 330, 120, 95, 0, Math.PI, 0); ctx.fill();
+        ctx.fillStyle = '#1E293B'; ctx.beginPath(); ctx.arc(315, 405, 10, 0, Math.PI * 2); ctx.arc(405, 405, 10, 0, Math.PI * 2); ctx.fill();
       } else if (type === 'produk') {
         const g = ctx.createLinearGradient(0, 0, 720, 900);
-        g.addColorStop(0, '#FEF3C7');
-        g.addColorStop(1, '#FDE68A');
-        ctx.fillStyle = g;
-        ctx.fillRect(0, 0, 720, 900);
-        ctx.fillStyle = '#FFFFFF';
-        ctx.fillRect(140, 640, 440, 120);
-        ctx.fillStyle = '#0D9488';
-        ctx.beginPath();
-        ctx.roundRect(270, 280, 180, 360, 24);
-        ctx.fill();
-        ctx.fillStyle = '#FFFFFF';
-        ctx.fillRect(300, 380, 120, 140);
-        ctx.fillStyle = '#0F172A';
-        ctx.font = 'bold 22px sans-serif';
-        ctx.textAlign = 'center';
-        ctx.fillText('KOPI NUSANTARA', 360, 445);
-        ctx.font = '14px sans-serif';
-        ctx.fillText('250 GR • ARABIKA', 360, 475);
+        g.addColorStop(0, '#FEF3C7'); g.addColorStop(1, '#FDE68A');
+        ctx.fillStyle = g; ctx.fillRect(0, 0, 720, 900);
+        ctx.fillStyle = '#FFFFFF'; ctx.fillRect(140, 640, 440, 120);
+        ctx.fillStyle = '#0D9488'; ctx.beginPath(); ctx.roundRect(270, 280, 180, 360, 24); ctx.fill();
+        ctx.fillStyle = '#FFFFFF'; ctx.fillRect(300, 380, 120, 140);
+        ctx.fillStyle = '#0F172A'; ctx.font = 'bold 22px sans-serif'; ctx.textAlign = 'center';
+        ctx.fillText('KOPI NUSANTARA', 360, 445); ctx.font = '14px sans-serif'; ctx.fillText('250 GR • ARABIKA', 360, 475);
       } else {
         const g = ctx.createLinearGradient(0, 0, 720, 900);
-        g.addColorStop(0, '#FCE7F3');
-        g.addColorStop(1, '#E0E7FF');
-        ctx.fillStyle = g;
-        ctx.fillRect(0, 0, 720, 900);
-        ctx.fillStyle = '#334155';
-        ctx.beginPath();
-        ctx.ellipse(260, 820, 150, 160, 0, Math.PI, 0);
-        ctx.fill();
-        ctx.fillStyle = '#4F46E5';
-        ctx.beginPath();
-        ctx.ellipse(460, 830, 145, 150, 0, Math.PI, 0);
-        ctx.fill();
-        ctx.fillStyle = '#F1C29B';
-        ctx.beginPath();
-        ctx.arc(260, 460, 85, 0, Math.PI * 2);
-        ctx.arc(460, 485, 80, 0, Math.PI * 2);
-        ctx.fill();
+        g.addColorStop(0, '#FCE7F3'); g.addColorStop(1, '#E0E7FF');
+        ctx.fillStyle = g; ctx.fillRect(0, 0, 720, 900);
+        ctx.fillStyle = '#334155'; ctx.beginPath(); ctx.ellipse(260, 820, 150, 160, 0, Math.PI, 0); ctx.fill();
+        ctx.fillStyle = '#4F46E5'; ctx.beginPath(); ctx.ellipse(460, 830, 145, 150, 0, Math.PI, 0); ctx.fill();
+        ctx.fillStyle = '#F1C29B'; ctx.beginPath(); ctx.arc(260, 460, 85, 0, Math.PI * 2); ctx.arc(460, 485, 80, 0, Math.PI * 2); ctx.fill();
       }
 
       state.photos = [{
@@ -833,7 +816,7 @@
     }
 
     // =========================================================
-    // STEP 2: 4-TAB WORKSPACE SELECTION
+    // STEP 2 & STEP 3 RENDERERS
     // =========================================================
     function updateStep2Header() {
       const count = state.photos.length;
@@ -841,8 +824,7 @@
         ? 'Mode Kanvas Text-to-Visual Aktif'
         : `${count} foto siap diproses dalam antrean`;
 
-      const thumbsWrap = document.getElementById('step2-thumbs');
-      thumbsWrap.innerHTML = state.photos.slice(0, 4).map(p => `
+      document.getElementById('step2-thumbs').innerHTML = state.photos.slice(0, 4).map(p => `
         <img src="${p.originalDataUrl}" alt="${p.name}" class="w-11 h-11 rounded-xl object-cover border-2 border-white shadow-sm" />
       `).join('');
     }
@@ -850,11 +832,9 @@
     function switchCategoryTab(tabId) {
       state.activeTab = tabId;
       document.querySelectorAll('.cat-tab').forEach(btn => {
-        if (btn.id === `tab-${tabId}`) {
-          btn.className = 'cat-tab whitespace-nowrap px-4 py-2.5 rounded-xl text-sm font-bold transition-all bg-indigo-600 text-white shadow-sm';
-        } else {
-          btn.className = 'cat-tab whitespace-nowrap px-4 py-2.5 rounded-xl text-sm font-bold transition-all bg-white text-slate-600 hover:bg-slate-100 border border-slate-200';
-        }
+        btn.className = btn.id === `tab-${tabId}`
+          ? 'cat-tab whitespace-nowrap px-4 py-2.5 rounded-xl text-sm font-bold transition-all bg-indigo-600 text-white shadow-sm'
+          : 'cat-tab whitespace-nowrap px-4 py-2.5 rounded-xl text-sm font-bold transition-all bg-white text-slate-600 hover:bg-slate-100 border border-slate-200';
       });
       renderWorkspaceCards();
     }
@@ -866,9 +846,7 @@
         <button onclick="selectWorkspace('${item.id}')" class="group text-left bg-white rounded-2xl border border-slate-200 hover:border-indigo-400 p-5 shadow-xs hover:shadow-lg hover:shadow-indigo-100/50 transition-all flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-3">
-              <span class="px-2.5 py-1 rounded-lg bg-slate-100 group-hover:bg-indigo-50 text-slate-600 group-hover:text-indigo-700 text-[11px] font-bold transition-colors">
-                ${item.tag}
-              </span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 group-hover:bg-indigo-50 text-slate-600 group-hover:text-indigo-700 text-[11px] font-bold transition-colors">${item.tag}</span>
               <span class="w-7 h-7 rounded-full bg-slate-50 group-hover:bg-indigo-600 text-slate-400 group-hover:text-white flex items-center justify-center transition-colors">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
               </span>
@@ -877,8 +855,7 @@
             <p class="text-xs text-slate-500 leading-relaxed">${item.desc}</p>
           </div>
           <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-semibold text-teal-600">
-            <span>Buka Meja Editor</span>
-            <span>&rarr;</span>
+            <span>Buka Meja Editor</span><span>&rarr;</span>
           </div>
         </button>
       `).join('');
@@ -892,9 +869,6 @@
       }
     }
 
-    // =========================================================
-    // STEP 3: EDITOR DESK & DYNAMIC CONTROLS
-    // =========================================================
     function initEditorDesk() {
       const ws = state.selectedWorkspace;
       document.getElementById('editor-mode-badge').textContent = ws.title;
@@ -903,9 +877,7 @@
 
       const batchBtn = document.getElementById('btn-process-batch');
       batchBtn.classList.toggle('hidden', state.photos.length <= 1);
-      if (state.photos.length > 1) {
-        batchBtn.textContent = `Proses Semua Antrean (${state.photos.length} Foto)`;
-      }
+      if (state.photos.length > 1) batchBtn.textContent = `Proses Semua Antrean (${state.photos.length} Foto)`;
 
       renderQueueSidebar();
       renderDynamicControls();
@@ -949,31 +921,23 @@
       const photo = state.photos[state.activePhotoIndex];
       const box = document.getElementById('history-strip-box');
       const wrap = document.getElementById('history-thumbnails');
-
-      if (!photo || !photo.history || photo.history.length === 0) {
+      if (!photo || !photo.history?.length) {
         box.classList.add('hidden');
         return;
       }
-
       box.classList.remove('hidden');
-      wrap.innerHTML = photo.history.map((itemUrl, i) => {
-        const isCurrent = photo.processedDataUrl === itemUrl;
-        return `
-          <button onclick="selectHistoryItem(${i})" class="shrink-0 rounded-lg overflow-hidden border-2 transition-all ${isCurrent ? 'border-indigo-600 ring-2 ring-indigo-100' : 'border-slate-200 opacity-75 hover:opacity-100'}">
-            <img src="${itemUrl}" class="w-12 h-12 object-cover" title="Variasi #${i + 1}" />
-          </button>
-        `;
-      }).join('');
+      wrap.innerHTML = photo.history.map((itemUrl, i) => `
+        <button onclick="selectHistoryItem(${i})" class="shrink-0 rounded-lg overflow-hidden border-2 transition-all ${photo.processedDataUrl === itemUrl ? 'border-indigo-600 ring-2 ring-indigo-100' : 'border-slate-200 opacity-75 hover:opacity-100'}">
+          <img src="${itemUrl}" class="w-12 h-12 object-cover" title="Variasi #${i + 1}" />
+        </button>
+      `).join('');
     }
 
     function selectHistoryItem(histIndex) {
       const photo = state.photos[state.activePhotoIndex];
       if (!photo || !photo.history[histIndex]) return;
       photo.processedDataUrl = photo.history[histIndex];
-      renderQueueSidebar();
-      renderHistoryStrip();
-      updateCompareUI();
-      renderCanvasPreview();
+      renderQueueSidebar(); renderHistoryStrip(); updateCompareUI(); renderCanvasPreview();
     }
 
     function renderDynamicControls() {
@@ -1055,13 +1019,9 @@
       renderCanvasPreview();
     }
 
-    // =========================================================
-    // CANVAS RENDERING & OVERLAYS
-    // =========================================================
     function renderCanvasPreview() {
       const photo = state.photos[state.activePhotoIndex];
       if (!photo) return;
-
       const canvas = document.getElementById('preview-canvas');
       const ctx = canvas.getContext('2d');
       const showGuide = document.getElementById('toggle-overlay').checked;
@@ -1074,10 +1034,8 @@
           targetW = 600;
           targetH = state.printSize === '2x3' ? 900 : state.printSize === '4x6' ? 900 : 800;
         }
-
         canvas.width = targetW;
         canvas.height = targetH;
-
         drawImageCover(ctx, origImg, 0, 0, targetW, targetH);
 
         if (photo.processedDataUrl) {
@@ -1085,7 +1043,6 @@
           procImg.onload = () => {
             const splitPct = state.compareMode ? Number(document.getElementById('compare-range').value) / 100 : 1;
             const splitX = targetW * splitPct;
-
             ctx.save();
             ctx.beginPath();
             ctx.rect(0, 0, splitX, targetH);
@@ -1094,14 +1051,9 @@
             ctx.restore();
 
             if (state.compareMode && splitPct > 0 && splitPct < 1) {
-              ctx.strokeStyle = '#FFFFFF';
-              ctx.lineWidth = 3;
-              ctx.beginPath();
-              ctx.moveTo(splitX, 0);
-              ctx.lineTo(splitX, targetH);
-              ctx.stroke();
+              ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 3;
+              ctx.beginPath(); ctx.moveTo(splitX, 0); ctx.lineTo(splitX, targetH); ctx.stroke();
             }
-
             drawWorkspaceOverlays(ctx, targetW, targetH, showGuide);
           };
           procImg.src = photo.processedDataUrl;
@@ -1114,29 +1066,20 @@
 
     function drawImageCover(ctx, img, x, y, w, h) {
       const r = Math.max(w / img.width, h / img.height);
-      const nw = img.width * r;
-      const nh = img.height * r;
-      const cx = (w - nw) * 0.5;
-      const cy = (h - nh) * 0.5;
-      ctx.drawImage(img, x + cx, y + cy, nw, nh);
+      const nw = img.width * r; const nh = img.height * r;
+      ctx.drawImage(img, x + (w - nw) * 0.5, y + (h - nh) * 0.5, nw, nh);
     }
 
     function drawWorkspaceOverlays(ctx, w, h, showGuide) {
       const id = state.selectedWorkspace.id;
-
       if (id === 'sampul-editorial') {
         ctx.save();
         const grad = ctx.createLinearGradient(0, 0, 0, h * 0.35);
-        grad.addColorStop(0, 'rgba(15, 23, 42, 0.7)');
-        grad.addColorStop(1, 'rgba(15, 23, 42, 0)');
-        ctx.fillStyle = grad;
-        ctx.fillRect(0, 0, w, h * 0.35);
-
-        ctx.fillStyle = '#FFFFFF';
-        ctx.textAlign = 'center';
+        grad.addColorStop(0, 'rgba(15, 23, 42, 0.7)'); grad.addColorStop(1, 'rgba(15, 23, 42, 0)');
+        ctx.fillStyle = grad; ctx.fillRect(0, 0, w, h * 0.35);
+        ctx.fillStyle = '#FFFFFF'; ctx.textAlign = 'center';
         ctx.font = `bold ${Math.round(w * 0.11)}px "Playfair Display", serif`;
         ctx.fillText(state.magazineTitle || 'LENSA KARYA', w / 2, h * 0.14);
-
         ctx.font = `600 ${Math.round(w * 0.028)}px "Plus Jakarta Sans", sans-serif`;
         ctx.fillStyle = '#E2E8F0';
         ctx.fillText(state.magazineSubtitle || '', w / 2, h * 0.19);
@@ -1146,25 +1089,12 @@
       if (id === 'pas-foto' && showGuide) {
         ctx.save();
         ctx.strokeStyle = 'rgba(13, 148, 136, 0.85)';
-        ctx.setLineDash([8, 6]);
-        ctx.lineWidth = 2;
-
-        ctx.beginPath();
-        ctx.moveTo(w / 2, 0);
-        ctx.lineTo(w / 2, h);
-        ctx.stroke();
-
-        const topY = h * 0.14;
-        const eyeY = h * 0.42;
-        const chinY = h * 0.68;
-
+        ctx.setLineDash([8, 6]); ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.moveTo(w / 2, 0); ctx.lineTo(w / 2, h); ctx.stroke();
+        const topY = h * 0.14, eyeY = h * 0.42, chinY = h * 0.68;
         [topY, eyeY, chinY].forEach(yPos => {
-          ctx.beginPath();
-          ctx.moveTo(w * 0.15, yPos);
-          ctx.lineTo(w * 0.85, yPos);
-          ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(w * 0.15, yPos); ctx.lineTo(w * 0.85, yPos); ctx.stroke();
         });
-
         ctx.beginPath();
         ctx.ellipse(w / 2, (topY + chinY) / 2, w * 0.24, (chinY - topY) / 2, 0, 0, Math.PI * 2);
         ctx.stroke();
@@ -1187,11 +1117,10 @@
     }
 
     // =========================================================
-    // AI PROCESSING (SINGLE & BATCH WITH GEMINI API + FALLBACK)
+    // AI PROCESSING + QUOTA FALLBACK
     // =========================================================
     async function processWithAI(runBatch = false) {
-      if (state.photos.length === 0) return;
-
+      if (!state.photos.length) return;
       const loading = document.getElementById('ai-loading-overlay');
       const loadingTitle = document.getElementById('ai-loading-title');
       const loadingSub = document.getElementById('ai-loading-sub');
@@ -1200,11 +1129,9 @@
       loading.classList.remove('hidden');
       feedback.classList.add('hidden');
 
-      const indices = runBatch
-        ? state.photos.map((_, idx) => idx)
-        : [state.activePhotoIndex];
-
-      let lastFallbackReason = '';
+      const indices = runBatch ? state.photos.map((_, idx) => idx) : [state.activePhotoIndex];
+      let noticeMsg = '';
+      let noticeType = 'success';
 
       for (let i = 0; i < indices.length; i++) {
         const idx = indices[i];
@@ -1220,84 +1147,106 @@
         photo.processedDataUrl = result.dataUrl;
         photo.history.unshift(result.dataUrl);
         if (photo.history.length > 6) photo.history.pop();
-        if (result.fallbackReason) lastFallbackReason = result.fallbackReason;
+        if (result.noticeMsg) {
+          noticeMsg = result.noticeMsg;
+          noticeType = result.noticeType || 'info';
+        }
       }
 
       loading.classList.add('hidden');
       state.compareMode = true;
+      renderDynamicControls();
       renderQueueSidebar();
       renderHistoryStrip();
       updateCompareUI();
       renderCanvasPreview();
 
-      if (lastFallbackReason === 'NO_API_KEY') {
-        showFeedback('Mode Simulasi Lokal aktif (masukkan Gemini API Key di pojok kanan atas untuk generasi AI penuh).', 'info');
-      } else if (lastFallbackReason) {
-        showFeedback(`Dialihkan ke peningkatan studio lokal: ${lastFallbackReason}`, 'info');
-      } else {
-        showFeedback(runBatch ? `Seluruh ${indices.length} foto selesai diproses!` : 'Pemrosesan AI berhasil! Anda dapat membandingkan hasil atau mengunduh.', 'success');
+      if (!noticeMsg) {
+        noticeMsg = runBatch
+          ? `Seluruh ${indices.length} foto selesai diproses!`
+          : 'Pemrosesan AI berhasil! Bandingkan hasil atau unduh berkasnya.';
       }
+      showFeedback(noticeMsg, noticeType);
     }
 
     async function generateImageForPhoto(photo) {
       const ws = state.selectedWorkspace;
       const customNote = document.getElementById('custom-prompt-input').value.trim();
-      let fullPrompt = ws.promptBase;
+      const detectedExtra = getDetectedKeywordPromptAdditions();
 
+      let fullPrompt = ws.promptBase;
       if (ws.id === 'pas-foto') {
-        const bgName = state.bgColor === '#DC2626' ? 'solid crimson red (#DC2626)' : state.bgColor === '#1D4ED8' ? 'solid royal blue (#1D4ED8)' : 'solid clean white (#FFFFFF)';
+        const bgName = state.bgColor === '#DC2626'
+          ? 'solid crimson red (#DC2626)'
+          : state.bgColor === '#1D4ED8'
+          ? 'solid royal blue (#1D4ED8)'
+          : 'solid clean white (#FFFFFF)';
         fullPrompt += ` Replace background cleanly with ${bgName}. Aspect ratio ${state.printSize}.`;
       }
+      if (detectedExtra) {
+        fullPrompt += ` Detected editing enhancements: ${detectedExtra}.`;
+      }
       if (customNote) {
-        fullPrompt += ` Additional instruction: ${customNote}`;
+        fullPrompt += ` User instruction: ${customNote}`;
       }
 
       const apiKey = localStorage.getItem('lensakarya_gemini_key') || '';
-
-      try {
-        if (!apiKey) {
-          const simUrl = await applyLocalStudioSimulation(photo.originalDataUrl, ws.id);
-          return { dataUrl: simUrl, fallbackReason: 'NO_API_KEY' };
-        }
-
-        const base64Data = photo.originalDataUrl.split(',')[1];
-        const mimeType = photo.originalDataUrl.split(';')[0].split(':')[1] || 'image/png';
-
-        const parts = [{ text: fullPrompt }];
-        if (!state.textOnlyMode) {
-          parts.push({
-            inlineData: {
-              mimeType: mimeType,
-              data: base64Data
-            }
-          });
-        }
-
-        const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent?key=${encodeURIComponent(apiKey)}`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: [{ parts }]
-          })
-        });
-
-        const data = await response.json();
-        const imgPart = data?.candidates?.[0]?.content?.parts?.find(p => p.inlineData);
-
-        if (imgPart && imgPart.inlineData) {
-          return {
-            dataUrl: `data:${imgPart.inlineData.mimeType};base64,${imgPart.inlineData.data}`,
-            fallbackReason: null
-          };
-        }
-        throw new Error(data?.error?.message || 'Model tidak mengembalikan gambar.');
-      } catch (err) {
-        const simUrl = await applyLocalStudioSimulation(photo.originalDataUrl, ws.id);
-        return { dataUrl: simUrl, fallbackReason: err.message };
+      if (!apiKey) {
+        const simUrl = await applyLocalStudioSimulation(photo.originalDataUrl, ws.id, detectedExtra);
+        return {
+          dataUrl: simUrl,
+          noticeMsg: 'Mode Studio Lokal aktif (belum ada Gemini API Key). Kata kunci & perintah tetap diterapkan ke pratinjau.',
+          noticeType: 'info'
+        };
       }
+
+      const modelsToTry = ['gemini-2.5-flash-image', 'gemini-2.0-flash-exp-image-generation'];
+      const base64Data = photo.originalDataUrl.split(',')[1];
+      const mimeType = photo.originalDataUrl.split(';')[0].split(':')[1] || 'image/png';
+
+      const parts = [{ text: fullPrompt }];
+      if (!state.textOnlyMode) {
+        parts.push({ inlineData: { mimeType, data: base64Data } });
+      }
+
+      let lastErr = '';
+      for (const model of modelsToTry) {
+        try {
+          const response = await fetch(
+            `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`,
+            {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ contents: [{ parts }] })
+            }
+          );
+          const data = await response.json();
+          const imgPart = data?.candidates?.[0]?.content?.parts?.find(p => p.inlineData);
+          if (imgPart?.inlineData) {
+            return {
+              dataUrl: `data:${imgPart.inlineData.mimeType};base64,${imgPart.inlineData.data}`,
+              noticeMsg: `Berhasil diproses dengan model ${model}.`,
+              noticeType: 'success'
+            };
+          }
+          lastErr = data?.error?.message || `Respons kosong dari ${model}`;
+        } catch (err) {
+          lastErr = err.message;
+        }
+      }
+
+      const simUrl = await applyLocalStudioSimulation(photo.originalDataUrl, ws.id, detectedExtra);
+      const isQuota = /quota|limit:\s*0|rate-limit/i.test(lastErr);
+      return {
+        dataUrl: simUrl,
+        noticeMsg: isQuota
+          ? 'Kuota Gemini API sedang penuh/terbatas (limit: 0 pada paket saat ini). Hasil dialihkan ke Studio Lokal dengan penyesuaian warna & kata kunci.'
+          : `Dialihkan ke Studio Lokal: ${lastErr}`,
+        noticeType: 'info'
+      };
     }
 
-    function applyLocalStudioSimulation(dataUrl, modeId) {
+    function applyLocalStudioSimulation(dataUrl, modeId, detectedExtra = '') {
       return new Promise(resolve => {
         const img = new Image();
         img.onload = () => {
@@ -1311,12 +1260,12 @@
             ctx.fillRect(0, 0, c.width, c.height);
           }
 
-          ctx.filter = modeId === 'restorasi-hd'
-            ? 'contrast(1.12) saturate(1.18) brightness(1.04)'
-            : modeId === 'diorama-mini'
-            ? 'saturate(1.45) contrast(1.2)'
-            : 'contrast(1.06) brightness(1.03) saturate(1.08)';
+          let filterStr = 'contrast(1.06) brightness(1.03) saturate(1.08)';
+          if (modeId === 'restorasi-hd') filterStr = 'contrast(1.12) saturate(1.18) brightness(1.04)';
+          if (modeId === 'diorama-mini') filterStr = 'saturate(1.45) contrast(1.2)';
+          if (/bright warm/i.test(detectedExtra)) filterStr = 'brightness(1.09) contrast(1.05) saturate(1.1)';
 
+          ctx.filter = filterStr;
           ctx.drawImage(img, 0, 0, c.width, c.height);
           resolve(c.toDataURL('image/png'));
         };
@@ -1334,7 +1283,7 @@
     }
 
     // =========================================================
-    // DOWNLOAD, BATCH EXPORT & A4 MULTI-PRINT SHEET
+    // DOWNLOAD, A4 & SESSION JSON
     // =========================================================
     function downloadSingleImage(format) {
       const prevGuide = document.getElementById('toggle-overlay').checked;
@@ -1343,12 +1292,10 @@
 
       setTimeout(() => {
         const canvas = document.getElementById('preview-canvas');
-        const mime = format === 'jpeg' ? 'image/jpeg' : 'image/png';
         const link = document.createElement('a');
         link.download = `LensaKarya_${state.selectedWorkspace.id}_${Date.now()}.${format === 'jpeg' ? 'jpg' : 'png'}`;
-        link.href = canvas.toDataURL(mime, 0.95);
+        link.href = canvas.toDataURL(format === 'jpeg' ? 'image/jpeg' : 'image/png', 0.95);
         link.click();
-
         document.getElementById('toggle-overlay').checked = prevGuide;
         renderCanvasPreview();
       }, 80);
@@ -1375,22 +1322,13 @@
       setTimeout(() => {
         const sourceCanvas = document.getElementById('preview-canvas');
         const a4 = document.createElement('canvas');
-        a4.width = 1240;
-        a4.height = 1754;
+        a4.width = 1240; a4.height = 1754;
         const ctx = a4.getContext('2d');
-
-        ctx.fillStyle = '#FFFFFF';
-        ctx.fillRect(0, 0, a4.width, a4.height);
-
-        ctx.fillStyle = '#64748B';
-        ctx.font = 'bold 20px sans-serif';
+        ctx.fillStyle = '#FFFFFF'; ctx.fillRect(0, 0, a4.width, a4.height);
+        ctx.fillStyle = '#64748B'; ctx.font = 'bold 20px sans-serif';
         ctx.fillText(`LEMBAR CETAK A4 — LENSAKARYA AI (${state.selectedWorkspace.title.toUpperCase()})`, 60, 65);
 
-        const cols = 3;
-        const rows = 3;
-        const marginX = 60;
-        const marginY = 100;
-        const gap = 30;
+        const cols = 3, rows = 3, marginX = 60, marginY = 100, gap = 30;
         const cellW = (a4.width - marginX * 2 - gap * (cols - 1)) / cols;
         const cellH = (a4.height - marginY - 80 - gap * (rows - 1)) / rows;
 
@@ -1399,8 +1337,7 @@
             const x = marginX + c * (cellW + gap);
             const y = marginY + r * (cellH + gap);
             drawImageCover(ctx, sourceCanvas, x, y, cellW, cellH);
-            ctx.strokeStyle = '#CBD5E1';
-            ctx.lineWidth = 1.5;
+            ctx.strokeStyle = '#CBD5E1'; ctx.lineWidth = 1.5;
             ctx.strokeRect(x, y, cellW, cellH);
           }
         }
@@ -1409,15 +1346,11 @@
         link.download = `Cetak_A4_LensaKarya_${Date.now()}.jpg`;
         link.href = a4.toDataURL('image/jpeg', 0.95);
         link.click();
-
         document.getElementById('toggle-overlay').checked = prevGuide;
         renderCanvasPreview();
       }, 80);
     }
 
-    // =========================================================
-    // SESSION IMPORT / EXPORT (JSON)
-    // =========================================================
     function exportSessionJSON() {
       const payload = {
         app: 'LensaKarya AI',
@@ -1465,9 +1398,6 @@
       event.target.value = '';
     }
 
-    // =========================================================
-    // MODALS
-    // =========================================================
     function toggleApiKeyModal() {
       document.getElementById('apikey-modal').classList.toggle('hidden');
     }
@@ -1476,7 +1406,7 @@
       const val = document.getElementById('api-key-field').value.trim();
       localStorage.setItem('lensakarya_gemini_key', val);
       toggleApiKeyModal();
-      showFeedback(val ? 'Gemini API Key berhasil disimpan.' : 'API Key dihapus; mode simulasi lokal aktif.', 'info');
+      showFeedback(val ? 'Gemini API Key berhasil disimpan.' : 'API Key dihapus; mode studio lokal aktif.', 'info');
     }
 
     function toggleHelpModal() {
